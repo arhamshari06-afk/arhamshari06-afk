@@ -13,6 +13,12 @@
 
 ---
 
+## 🏆 GitHub Trophies
+
+[![Trophies](https://github-profile-trophy.vercel.app/?username=arhamshari06-afk&theme=tokyonight&no-frame=true)](https://github.com/arhamshari06-afk)
+
+---
+
 ## 🛠️ Skills & Tools
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
@@ -21,14 +27,6 @@
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-
----
-
-## 📌 Featured Projects
-
-| Project | Description |
-|---------|-------------|
-| 🚧 _Coming soon_ | My first public project will be pinned here — stay tuned! |
 
 ---
 

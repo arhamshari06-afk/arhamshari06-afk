@@ -1,16 +1,47 @@
-## Hi there 👋
+# Hi there, I'm Arham 👋
 
-<!--
-**arhamshari06-afk/arhamshari06-afk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Aspiring Developer | 🌱 Always learning | 🤝 Open to collaborations
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧑‍💻 About Me
+
+- 🔭 I'm currently working on building my skills in software development
+- 🌱 I'm currently learning **Python** and **Web Development**
+- 💬 Ask me about anything — happy to help and learn together
+- 📫 How to reach me: via GitHub
+
+---
+
+## 🛠️ Skills & Tools
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+
+---
+
+## 📌 Featured Projects
+
+| Project | Description |
+|---------|-------------|
+| 🚧 _Coming soon_ | My first public project will be pinned here — stay tuned! |
+
+---
+
+## 📈 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=arhamshari06-afk&show_icons=true&theme=tokyonight)
+
+---
+
+<h3>🌟 Let's connect</h3>
+
+<p>
+  <a href="https://github.com/arhamshari06-afk">
+    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
